@@ -1,6 +1,13 @@
 {
   "repositories": [
     {
+      "name": "GPGPU",
+      "source": "https://github.com/TsiantosD/ECE415-High-Performance-Computing.git",
+      "destination": "https://github.com/RISCV-GPGPU/GPGPU.git",
+      "default_branch": "main",
+      "lfs": false
+    },
+    {
       "name": "ECE415-High-Performance-Computing",
       "source": "https://github.com/TsiantosD/ECE415-High-Performance-Computing.git",
       "destination": "https://github.com/PANAGIVTHS/ECE415-High-Performance-Computing.git",
